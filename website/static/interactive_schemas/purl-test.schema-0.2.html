@@ -1,4 +1,5 @@
-
+<!--  -->
+ 
 
 <!DOCTYPE html>
 <html lang="en">
@@ -28,6 +29,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordionschema">
     <div class="card">
         <div class="card-header" id="headingschema">
@@ -48,6 +51,8 @@
         
 
         
+        
+
         
 
         
@@ -86,39 +91,44 @@
 <span class="description"><p>A PURL test case with input and expected output.</p>
 </span>
 
-    <div class="all-of-value" id="tests_items_allOf"><h2 class="handle">
+    <div class="all-of-value" id="tests_items_allOf"><!-- <h2 class="handle">
   <label>All of</label>
 </h2><ul class="nav nav-tabs" id="tabstests_items_allOf_allOf" role="tablist"><li class="nav-item">
             <a class="nav-link active allOf-option"
                id="tests_items_allOf_i0" data-toggle="tab" href="#tab-pane_tests_items_allOf_i0" role="tab"
                onclick="setAnchor('#tests_items_allOf_i0')"
-            >Requirement 1</a>
+            >build-success</a>
         </li><li class="nav-item">
             <a class="nav-link allOf-option"
                id="tests_items_allOf_i1" data-toggle="tab" href="#tab-pane_tests_items_allOf_i1" role="tab"
                onclick="setAnchor('#tests_items_allOf_i1')"
-            >Requirement 2</a>
+            >parse-success</a>
         </li><li class="nav-item">
             <a class="nav-link allOf-option"
                id="tests_items_allOf_i2" data-toggle="tab" href="#tab-pane_tests_items_allOf_i2" role="tab"
                onclick="setAnchor('#tests_items_allOf_i2')"
-            >Requirement 3</a>
+            >validate-success</a>
         </li><li class="nav-item">
             <a class="nav-link allOf-option"
                id="tests_items_allOf_i3" data-toggle="tab" href="#tab-pane_tests_items_allOf_i3" role="tab"
                onclick="setAnchor('#tests_items_allOf_i3')"
-            >Requirement 4</a>
+            >build-failure</a>
         </li><li class="nav-item">
             <a class="nav-link allOf-option"
                id="tests_items_allOf_i4" data-toggle="tab" href="#tab-pane_tests_items_allOf_i4" role="tab"
                onclick="setAnchor('#tests_items_allOf_i4')"
-            >Requirement 5</a>
+            >parse-failure</a>
+        </li><li class="nav-item">
+            <a class="nav-link allOf-option"
+               id="tests_items_allOf_i5" data-toggle="tab" href="#tab-pane_tests_items_allOf_i5" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i5')"
+            >validate-failure</a>
         </li></ul>
 <div class="tab-content card"><div class="tab-pane fade card-body active show"
              id="tab-pane_tests_items_allOf_i0" role="tabpanel">
             
 
-    <span class="badge badge-dark value-type">Type: object</span><br/>
+    <h4>build-success</h4><span class="badge badge-dark value-type">Type: object</span><br/>
 <h2 class="handle">
     <label>Conditional Subschema</label>
 </h2>
@@ -156,6 +166,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordiontests_items_allOf_i0_if_test_type">
     <div class="card">
         <div class="card-header" id="headingtests_items_allOf_i0_if_test_type">
@@ -171,10 +183,12 @@
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: const</span><br/>
-<span class="const-value" id="tests_items_allOf_i0_if_test_type_const">Specific value: <code>"parse"</code></span>
+<span class="const-value" id="tests_items_allOf_i0_if_test_type_const">Specific value: <code>"build"</code></span>
         
 
         
+        
+
         
 
         
@@ -204,6 +218,8 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
@@ -224,6 +240,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordiontests_items_allOf_i0_then_input">
     <div class="card">
         <div class="card-header" id="headingtests_items_allOf_i0_then_input">
@@ -238,12 +256,219 @@
              data-parent="#accordiontests_items_allOf_i0_then_input">
             <div class="card-body pl-5">
 
-    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
-<span class="description"><p>A PURL string to use as a test input (canonical or not).</p>
+    <h4>Expected input of decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Test input as an object of decoded PURL components, unless expected_failure=true.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_type" onclick="setAnchor('#tests_items_allOf_i0_then_input_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_input_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_type"
+             data-parent="#accordiontests_items_allOf_i0_then_input_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
 </span>
         
 
         
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_namespace"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_namespace" onclick="setAnchor('#tests_items_allOf_i0_then_input_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_input_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_namespace"
+             data-parent="#accordiontests_items_allOf_i0_then_input_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_name"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_name" onclick="setAnchor('#tests_items_allOf_i0_then_input_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_input_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_name"
+             data-parent="#accordiontests_items_allOf_i0_then_input_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_version"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_version" onclick="setAnchor('#tests_items_allOf_i0_then_input_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_input_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_version"
+             data-parent="#accordiontests_items_allOf_i0_then_input_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_qualifiers" onclick="setAnchor('#tests_items_allOf_i0_then_input_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_input_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_qualifiers"
+             data-parent="#accordiontests_items_allOf_i0_then_input_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_subpath"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_subpath" onclick="setAnchor('#tests_items_allOf_i0_then_input_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_input_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_subpath"
+             data-parent="#accordiontests_items_allOf_i0_then_input_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_message" onclick="setAnchor('#tests_items_allOf_i0_then_expected_message')"><span class="property-name">expected_message</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i0_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Optional message describing required normalization of an input.</p>
+</span>
+        
+
+        
+        
+
         
 
         
@@ -265,33 +490,8 @@
              data-parent="#accordiontests_items_allOf_i0_then_expected_output">
             <div class="card-body pl-5">
 
-    <h4>Expected output decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
-<span class="description"><p>Test output as an object of decoded PURL components, unless expected_failure is true.</p>
-</span>
-
-     <span class="badge badge-info no-additional">No Additional Properties</span>
-        
-
-        
-        
-
-        
-<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_output_type">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_output_type">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_output_type"
-                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_output_type" onclick="setAnchor('#tests_items_allOf_i0_then_expected_output_type')"><span class="property-name">type</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i0_then_expected_output_type"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_output_type"
-             data-parent="#accordiontests_items_allOf_i0_then_expected_output_type">
-            <div class="card-body pl-5">
-
-    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL type component.</p>
+    <h4>Expected valid PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>Test output in the format of a valid PURL string.</p>
 </span>
         
 
@@ -299,145 +499,8 @@
         
 
         
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_output_namespace">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_output_namespace">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_output_namespace"
-                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_output_namespace" onclick="setAnchor('#tests_items_allOf_i0_then_expected_output_namespace')"><span class="property-name">namespace</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i0_then_expected_output_namespace"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_output_namespace"
-             data-parent="#accordiontests_items_allOf_i0_then_expected_output_namespace">
-            <div class="card-body pl-5">
-
-    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL namespace decoded component.</p>
-</span>
-        
 
         
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_output_name">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_output_name">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_output_name"
-                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_output_name" onclick="setAnchor('#tests_items_allOf_i0_then_expected_output_name')"><span class="property-name">name</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i0_then_expected_output_name"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_output_name"
-             data-parent="#accordiontests_items_allOf_i0_then_expected_output_name">
-            <div class="card-body pl-5">
-
-    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL name decoded component.</p>
-</span>
-        
-
-        
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_output_version">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_output_version">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_output_version"
-                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_output_version" onclick="setAnchor('#tests_items_allOf_i0_then_expected_output_version')"><span class="property-name">version</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i0_then_expected_output_version"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_output_version"
-             data-parent="#accordiontests_items_allOf_i0_then_expected_output_version">
-            <div class="card-body pl-5">
-
-    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL version decoded component.</p>
-</span>
-        
-
-        
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_output_qualifiers">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_output_qualifiers">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_output_qualifiers"
-                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_output_qualifiers" onclick="setAnchor('#tests_items_allOf_i0_then_expected_output_qualifiers')"><span class="property-name">qualifiers</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i0_then_expected_output_qualifiers"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_output_qualifiers"
-             data-parent="#accordiontests_items_allOf_i0_then_expected_output_qualifiers">
-            <div class="card-body pl-5">
-
-    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
-</span>
-        
-
-        
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_output_subpath">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_output_subpath">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_output_subpath"
-                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_output_subpath" onclick="setAnchor('#tests_items_allOf_i0_then_expected_output_subpath')"><span class="property-name">subpath</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i0_then_expected_output_subpath"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_output_subpath"
-             data-parent="#accordiontests_items_allOf_i0_then_expected_output_subpath">
-            <div class="card-body pl-5">
-
-    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL subpath decoded component.</p>
-</span>
-        
-
-        
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
             </div>
         </div>
     </div>
@@ -449,11 +512,13 @@
         
 
         
+
+        
         </div><div class="tab-pane fade card-body "
              id="tab-pane_tests_items_allOf_i1" role="tabpanel">
             
 
-    <span class="badge badge-dark value-type">Type: object</span><br/>
+    <h4>parse-success</h4><span class="badge badge-dark value-type">Type: object</span><br/>
 <h2 class="handle">
     <label>Conditional Subschema</label>
 </h2>
@@ -491,6 +556,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordiontests_items_allOf_i1_if_test_type">
     <div class="card">
         <div class="card-header" id="headingtests_items_allOf_i1_if_test_type">
@@ -506,10 +573,12 @@
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: const</span><br/>
-<span class="const-value" id="tests_items_allOf_i1_if_test_type_const">Specific value: <code>"build"</code></span>
+<span class="const-value" id="tests_items_allOf_i1_if_test_type_const">Specific value: <code>"parse"</code></span>
         
 
         
+        
+
         
 
         
@@ -539,6 +608,8 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
@@ -559,6 +630,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordiontests_items_allOf_i1_then_input">
     <div class="card">
         <div class="card-header" id="headingtests_items_allOf_i1_then_input">
@@ -573,37 +646,14 @@
              data-parent="#accordiontests_items_allOf_i1_then_input">
             <div class="card-body pl-5">
 
-    <h4>Expected input of decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
-<span class="description"><p>Test input as an object of decoded PURL components, unless expected_failure=true.</p>
-</span>
-
-     <span class="badge badge-info no-additional">No Additional Properties</span>
-        
-
-        
-        
-
-        
-<div class="accordion" id="accordiontests_items_allOf_i1_then_input_type">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i1_then_input_type">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_input_type"
-                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_input_type" onclick="setAnchor('#tests_items_allOf_i1_then_input_type')"><span class="property-name">type</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i1_then_input_type"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_input_type"
-             data-parent="#accordiontests_items_allOf_i1_then_input_type">
-            <div class="card-body pl-5">
-
-    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL type component.</p>
+    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>A PURL string to use as a test input (valid or not).</p>
 </span>
         
 
         
+        
+
         
 
         
@@ -611,22 +661,22 @@
         </div>
     </div>
 </div>
-<div class="accordion" id="accordiontests_items_allOf_i1_then_input_namespace">
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_message">
     <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i1_then_input_namespace">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_message">
             <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_input_namespace"
-                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_input_namespace" onclick="setAnchor('#tests_items_allOf_i1_then_input_namespace')"><span class="property-name">namespace</span></button>
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_message" onclick="setAnchor('#tests_items_allOf_i1_then_expected_message')"><span class="property-name">expected_message</span></button>
             </h2>
         </div>
 
-        <div id="tests_items_allOf_i1_then_input_namespace"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_input_namespace"
-             data-parent="#accordiontests_items_allOf_i1_then_input_namespace">
+        <div id="tests_items_allOf_i1_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_message">
             <div class="card-body pl-5">
 
-    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL namespace decoded component.</p>
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Optional message describing required normalization of an input.</p>
 </span>
         
 
@@ -634,118 +684,8 @@
         
 
         
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i1_then_input_name">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i1_then_input_name">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_input_name"
-                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_input_name" onclick="setAnchor('#tests_items_allOf_i1_then_input_name')"><span class="property-name">name</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i1_then_input_name"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_input_name"
-             data-parent="#accordiontests_items_allOf_i1_then_input_name">
-            <div class="card-body pl-5">
-
-    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL name decoded component.</p>
-</span>
-        
 
         
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i1_then_input_version">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i1_then_input_version">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_input_version"
-                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_input_version" onclick="setAnchor('#tests_items_allOf_i1_then_input_version')"><span class="property-name">version</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i1_then_input_version"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_input_version"
-             data-parent="#accordiontests_items_allOf_i1_then_input_version">
-            <div class="card-body pl-5">
-
-    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL version decoded component.</p>
-</span>
-        
-
-        
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i1_then_input_qualifiers">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i1_then_input_qualifiers">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_input_qualifiers"
-                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_input_qualifiers" onclick="setAnchor('#tests_items_allOf_i1_then_input_qualifiers')"><span class="property-name">qualifiers</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i1_then_input_qualifiers"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_input_qualifiers"
-             data-parent="#accordiontests_items_allOf_i1_then_input_qualifiers">
-            <div class="card-body pl-5">
-
-    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
-</span>
-        
-
-        
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
-<div class="accordion" id="accordiontests_items_allOf_i1_then_input_subpath">
-    <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i1_then_input_subpath">
-            <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_input_subpath"
-                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_input_subpath" onclick="setAnchor('#tests_items_allOf_i1_then_input_subpath')"><span class="property-name">subpath</span></button>
-            </h2>
-        </div>
-
-        <div id="tests_items_allOf_i1_then_input_subpath"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_input_subpath"
-             data-parent="#accordiontests_items_allOf_i1_then_input_subpath">
-            <div class="card-body pl-5">
-
-    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
-<span class="description"><p>Package-URL subpath decoded component.</p>
-</span>
-        
-
-        
-        
-
-        
-            </div>
-        </div>
-    </div>
-</div>
             </div>
         </div>
     </div>
@@ -764,8 +704,35 @@
              data-parent="#accordiontests_items_allOf_i1_then_expected_output">
             <div class="card-body pl-5">
 
-    <h4>Expected canonical PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
-<span class="description"><p>Test output in the format of a canonical PURL string.</p>
+    <h4>Expected output decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Test output as an object of decoded PURL components, unless expected_failure is true.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_type" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_type"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
 </span>
         
 
@@ -773,6 +740,157 @@
         
 
         
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_namespace"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_namespace" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_namespace"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_name"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_name" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_name"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_version"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_version" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_version"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_qualifiers" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_qualifiers"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_subpath"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_subpath" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_subpath"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
             </div>
         </div>
     </div>
@@ -784,11 +902,13 @@
         
 
         
+
+        
         </div><div class="tab-pane fade card-body "
              id="tab-pane_tests_items_allOf_i2" role="tabpanel">
             
 
-    <span class="badge badge-dark value-type">Type: object</span><br/>
+    <h4>validate-success</h4><span class="badge badge-dark value-type">Type: object</span><br/>
 <h2 class="handle">
     <label>Conditional Subschema</label>
 </h2>
@@ -826,6 +946,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordiontests_items_allOf_i2_if_test_type">
     <div class="card">
         <div class="card-header" id="headingtests_items_allOf_i2_if_test_type">
@@ -845,6 +967,36 @@
         
 
         
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i2_if_expected_failure">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i2_if_expected_failure">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i2_if_expected_failure"
+                        aria-expanded="" aria-controls="tests_items_allOf_i2_if_expected_failure" onclick="setAnchor('#tests_items_allOf_i2_if_expected_failure')"><span class="property-name">expected_failure</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i2_if_expected_failure"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i2_if_expected_failure"
+             data-parent="#accordiontests_items_allOf_i2_if_expected_failure">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i2_if_expected_failure_const">Specific value: <code>false</code></span>
+        
+
+        
+        
+
         
 
         
@@ -868,6 +1020,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordiontests_items_allOf_i2_then_input">
     <div class="card">
         <div class="card-header" id="headingtests_items_allOf_i2_then_input">
@@ -883,11 +1037,42 @@
             <div class="card-body pl-5">
 
     <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
-<span class="description"><p>A PURL string to use as a test input (canonical or not).</p>
+<span class="description"><p>A PURL string to use as a test input (valid or not).</p>
 </span>
         
 
         
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i2_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i2_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i2_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i2_then_expected_message" onclick="setAnchor('#tests_items_allOf_i2_then_expected_message')"><span class="property-name">expected_message</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i2_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i2_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i2_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Optional message describing required normalization of an input.</p>
+</span>
+        
+
+        
+        
+
         
 
         
@@ -909,12 +1094,14 @@
              data-parent="#accordiontests_items_allOf_i2_then_expected_output">
             <div class="card-body pl-5">
 
-    <h4>Expected canonical PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
-<span class="description"><p>Test output in the format of a canonical PURL string.</p>
+    <h4>Expected valid PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>Test output in the format of a valid PURL string.</p>
 </span>
         
 
         
+        
+
         
 
         
@@ -929,11 +1116,13 @@
         
 
         
+
+        
         </div><div class="tab-pane fade card-body "
              id="tab-pane_tests_items_allOf_i3" role="tabpanel">
             
 
-    <span class="badge badge-dark value-type">Type: object</span><br/>
+    <h4>build-failure</h4><span class="badge badge-dark value-type">Type: object</span><br/>
 <h2 class="handle">
     <label>Conditional Subschema</label>
 </h2>
@@ -971,6 +1160,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordiontests_items_allOf_i3_if_test_type">
     <div class="card">
         <div class="card-header" id="headingtests_items_allOf_i3_if_test_type">
@@ -986,10 +1177,12 @@
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: const</span><br/>
-<span class="const-value" id="tests_items_allOf_i3_if_test_type_const">Specific value: <code>"parse"</code></span>
+<span class="const-value" id="tests_items_allOf_i3_if_test_type_const">Specific value: <code>"build"</code></span>
         
 
         
+        
+
         
 
         
@@ -1019,6 +1212,8 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
@@ -1033,12 +1228,11 @@
 
     <span class="badge badge-dark value-type">Type: object</span><br/>
 
-        <div class="enum-value">
-    <h4>The following properties are required:</h4>
-    <ul class="list-group"><li class="list-group-item required-property">expected_message</li></ul>
-    </div>
+        
 
         
+        
+
         
 
         
@@ -1056,12 +1250,219 @@
              data-parent="#accordiontests_items_allOf_i3_then_input">
             <div class="card-body pl-5">
 
-    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
-<span class="description"><p>A PURL string to use as a test input (canonical or not).</p>
+    <h4>Expected input of  decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Test input as an object of decoded PURL components, unless expected_failure=true.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_type" onclick="setAnchor('#tests_items_allOf_i3_then_input_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_type"
+             data-parent="#accordiontests_items_allOf_i3_then_input_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
 </span>
         
 
         
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_namespace"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_namespace" onclick="setAnchor('#tests_items_allOf_i3_then_input_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_namespace"
+             data-parent="#accordiontests_items_allOf_i3_then_input_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_name"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_name" onclick="setAnchor('#tests_items_allOf_i3_then_input_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_name"
+             data-parent="#accordiontests_items_allOf_i3_then_input_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_version"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_version" onclick="setAnchor('#tests_items_allOf_i3_then_input_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_version"
+             data-parent="#accordiontests_items_allOf_i3_then_input_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_qualifiers" onclick="setAnchor('#tests_items_allOf_i3_then_input_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_qualifiers"
+             data-parent="#accordiontests_items_allOf_i3_then_input_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_subpath"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_subpath" onclick="setAnchor('#tests_items_allOf_i3_then_input_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_subpath"
+             data-parent="#accordiontests_items_allOf_i3_then_input_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_expected_message" onclick="setAnchor('#tests_items_allOf_i3_then_expected_message')"><span class="property-name">expected_message</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i3_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>The reason why a test failed or another message about the test result.</p>
+</span>
+        
+
+        
+        
+
         
 
         
@@ -1076,11 +1477,13 @@
         
 
         
+
+        
         </div><div class="tab-pane fade card-body "
              id="tab-pane_tests_items_allOf_i4" role="tabpanel">
             
 
-    <span class="badge badge-dark value-type">Type: object</span><br/>
+    <h4>parse-failure</h4><span class="badge badge-dark value-type">Type: object</span><br/>
 <h2 class="handle">
     <label>Conditional Subschema</label>
 </h2>
@@ -1118,6 +1521,8 @@
         
 
         
+
+        
 <div class="accordion" id="accordiontests_items_allOf_i4_if_test_type">
     <div class="card">
         <div class="card-header" id="headingtests_items_allOf_i4_if_test_type">
@@ -1133,10 +1538,12 @@
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: const</span><br/>
-<span class="const-value" id="tests_items_allOf_i4_if_test_type_const">Specific value: <code>"build"</code></span>
+<span class="const-value" id="tests_items_allOf_i4_if_test_type_const">Specific value: <code>"parse"</code></span>
         
 
         
+        
+
         
 
         
@@ -1166,6 +1573,8 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
@@ -1180,12 +1589,11 @@
 
     <span class="badge badge-dark value-type">Type: object</span><br/>
 
-        <div class="enum-value">
-    <h4>The following properties are required:</h4>
-    <ul class="list-group"><li class="list-group-item required-property">expected_message</li></ul>
-    </div>
+        
 
         
+        
+
         
 
         
@@ -1203,7 +1611,431 @@
              data-parent="#accordiontests_items_allOf_i4_then_input">
             <div class="card-body pl-5">
 
-    <h4>Expected input of  decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>A PURL string to use as a test input (valid or not).</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i4_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i4_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_expected_message" onclick="setAnchor('#tests_items_allOf_i4_then_expected_message')"><span class="property-name">expected_message</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i4_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i4_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>The reason why a test failed or another message about the test result.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div>
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_allOf_i5" role="tabpanel">
+            
+
+    <h4>validate-failure</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<h2 class="handle">
+    <label>Conditional Subschema</label>
+</h2>
+<p>If the conditions in the "If" tab are respected, then the conditions in the "Then" tab should be respected.
+    Otherwise, the conditions in the "Else" tab should be respected.</p>
+<ul class="nav nav-tabs" id="tests_items_allOf_i5_condition_tabs" role="tablist">
+    
+    <li class="nav-item">
+        <a class="nav-link active"
+           id="tests_items_allOf_i5_if" data-toggle="tab" href="#tab-pane_tests_items_allOf_i5_if" role="tab"
+           onclick="setAnchor('#tests_items_allOf_i5_if')"
+        >If</a>
+    </li>
+
+    
+        
+        <li class="nav-item">
+            <a class="nav-link"
+               id="tests_items_allOf_i5_then" data-toggle="tab" href="#tab-pane_tests_items_allOf_i5_then" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i5_then')"
+            >Then</a>
+        </li></ul>
+
+<div class="tab-content card">
+    
+    <div class="tab-pane fade card-body active show"
+         id="tab-pane_tests_items_allOf_i5_if" role="tabpanel">
+        
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i5_if_test_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i5_if_test_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i5_if_test_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i5_if_test_type" onclick="setAnchor('#tests_items_allOf_i5_if_test_type')"><span class="property-name">test_type</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i5_if_test_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i5_if_test_type"
+             data-parent="#accordiontests_items_allOf_i5_if_test_type">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i5_if_test_type_const">Specific value: <code>"validate"</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i5_if_expected_failure">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i5_if_expected_failure">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i5_if_expected_failure"
+                        aria-expanded="" aria-controls="tests_items_allOf_i5_if_expected_failure" onclick="setAnchor('#tests_items_allOf_i5_if_expected_failure')"><span class="property-name">expected_failure</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i5_if_expected_failure"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i5_if_expected_failure"
+             data-parent="#accordiontests_items_allOf_i5_if_expected_failure">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i5_if_expected_failure_const">Specific value: <code>true</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    
+        
+        <div class="tab-pane fade card-body"
+             id="tab-pane_tests_items_allOf_i5_then" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i5_then_input">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i5_then_input">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i5_then_input"
+                        aria-expanded="" aria-controls="tests_items_allOf_i5_then_input" onclick="setAnchor('#tests_items_allOf_i5_then_input')"><span class="property-name">input</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i5_then_input"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i5_then_input"
+             data-parent="#accordiontests_items_allOf_i5_then_input">
+            <div class="card-body pl-5">
+
+    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>A PURL string to use as a test input (valid or not).</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i5_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i5_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i5_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i5_then_expected_message" onclick="setAnchor('#tests_items_allOf_i5_then_expected_message')"><span class="property-name">expected_message</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i5_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i5_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i5_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>The reason why a test failed or another message about the test result.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div>
+        
+
+        
+        
+
+        
+
+        
+        </div></div> -->
+    <h2 class="handle">
+  <label>All of</label>
+</h2><!---->
+
+<ul class="nav nav-tabs" id="tabstests_items_allOf_allOf" role="tablist"><li class="nav-item">
+            <a class="nav-link active allOf-option"
+               id="tests_items_allOf_i0" data-toggle="tab" href="#tab-pane_tests_items_allOf_i0" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i0')"
+
+            >build-success</a>
+
+            <!-- >parse failure false</a> -->
+        </li><li class="nav-item">
+            <a class="nav-link allOf-option"
+               id="tests_items_allOf_i1" data-toggle="tab" href="#tab-pane_tests_items_allOf_i1" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i1')"
+
+            >parse-success</a>
+
+            <!-- >build failure false</a> -->
+        </li><li class="nav-item">
+            <a class="nav-link allOf-option"
+               id="tests_items_allOf_i2" data-toggle="tab" href="#tab-pane_tests_items_allOf_i2" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i2')"
+
+            >validate-success</a>
+
+            <!-- >validate failure false</a> -->
+        </li><li class="nav-item">
+            <a class="nav-link allOf-option"
+               id="tests_items_allOf_i3" data-toggle="tab" href="#tab-pane_tests_items_allOf_i3" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i3')"
+
+            >build-failure</a>
+
+            <!-- >parse failure true</a> -->
+        </li><li class="nav-item">
+            <a class="nav-link allOf-option"
+               id="tests_items_allOf_i4" data-toggle="tab" href="#tab-pane_tests_items_allOf_i4" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i4')"
+
+            >parse-failure</a>
+
+            <!-- >build failure true</a> -->
+        </li><li class="nav-item">
+            <a class="nav-link allOf-option"
+               id="tests_items_allOf_i5" data-toggle="tab" href="#tab-pane_tests_items_allOf_i5" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i5')"
+
+            >validate-failure</a>
+
+            <!-- >validate failure true</a> -->
+        </li></ul>
+<div class="tab-content card"><div class="tab-pane fade card-body active show"
+             id="tab-pane_tests_items_allOf_i0" role="tabpanel">
+            
+
+    <h4>build-success</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<h2 class="handle">
+    <label>Conditional Subschema</label>
+</h2>
+<p>If the conditions in the "If" tab are respected, then the conditions in the "Then" tab should be respected.
+    Otherwise, the conditions in the "Else" tab should be respected.</p>
+<ul class="nav nav-tabs" id="tests_items_allOf_i0_condition_tabs" role="tablist">
+    
+    <li class="nav-item">
+        <a class="nav-link active"
+           id="tests_items_allOf_i0_if" data-toggle="tab" href="#tab-pane_tests_items_allOf_i0_if" role="tab"
+           onclick="setAnchor('#tests_items_allOf_i0_if')"
+        >If</a>
+    </li>
+
+    
+        
+        <li class="nav-item">
+            <a class="nav-link"
+               id="tests_items_allOf_i0_then" data-toggle="tab" href="#tab-pane_tests_items_allOf_i0_then" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i0_then')"
+            >Then</a>
+        </li></ul>
+
+<div class="tab-content card">
+    
+    <div class="tab-pane fade card-body active show"
+         id="tab-pane_tests_items_allOf_i0_if" role="tabpanel">
+        
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i0_if_test_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_if_test_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_if_test_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_if_test_type" onclick="setAnchor('#tests_items_allOf_i0_if_test_type')"><span class="property-name">test_type</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_if_test_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_if_test_type"
+             data-parent="#accordiontests_items_allOf_i0_if_test_type">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i0_if_test_type_const">Specific value: <code>"build"</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_if_expected_failure">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_if_expected_failure">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_if_expected_failure"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_if_expected_failure" onclick="setAnchor('#tests_items_allOf_i0_if_expected_failure')"><span class="property-name">expected_failure</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_if_expected_failure"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_if_expected_failure"
+             data-parent="#accordiontests_items_allOf_i0_if_expected_failure">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i0_if_expected_failure_const">Specific value: <code>false</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    
+        
+        <div class="tab-pane fade card-body"
+             id="tab-pane_tests_items_allOf_i0_then" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input" onclick="setAnchor('#tests_items_allOf_i0_then_input')"><span class="property-name">input</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_input"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input"
+             data-parent="#accordiontests_items_allOf_i0_then_input">
+            <div class="card-body pl-5">
+
+    <h4>Expected input of decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
 <span class="description"><p>Test input as an object of decoded PURL components, unless expected_failure=true.</p>
 </span>
 
@@ -1214,18 +2046,20 @@
         
 
         
-<div class="accordion" id="accordiontests_items_allOf_i4_then_input_type">
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_type">
     <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i4_then_input_type">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_type">
             <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_input_type"
-                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_input_type" onclick="setAnchor('#tests_items_allOf_i4_then_input_type')"><span class="property-name">type</span></button>
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_type" onclick="setAnchor('#tests_items_allOf_i0_then_input_type')"><span class="property-name">type</span></button>
             </h2>
         </div>
 
-        <div id="tests_items_allOf_i4_then_input_type"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_input_type"
-             data-parent="#accordiontests_items_allOf_i4_then_input_type">
+        <div id="tests_items_allOf_i0_then_input_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_type"
+             data-parent="#accordiontests_items_allOf_i0_then_input_type">
             <div class="card-body pl-5">
 
     <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
@@ -1237,22 +2071,24 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
 </div>
-<div class="accordion" id="accordiontests_items_allOf_i4_then_input_namespace">
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_namespace">
     <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i4_then_input_namespace">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_namespace">
             <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_input_namespace"
-                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_input_namespace" onclick="setAnchor('#tests_items_allOf_i4_then_input_namespace')"><span class="property-name">namespace</span></button>
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_namespace"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_namespace" onclick="setAnchor('#tests_items_allOf_i0_then_input_namespace')"><span class="property-name">namespace</span></button>
             </h2>
         </div>
 
-        <div id="tests_items_allOf_i4_then_input_namespace"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_input_namespace"
-             data-parent="#accordiontests_items_allOf_i4_then_input_namespace">
+        <div id="tests_items_allOf_i0_then_input_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_namespace"
+             data-parent="#accordiontests_items_allOf_i0_then_input_namespace">
             <div class="card-body pl-5">
 
     <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
@@ -1264,22 +2100,24 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
 </div>
-<div class="accordion" id="accordiontests_items_allOf_i4_then_input_name">
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_name">
     <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i4_then_input_name">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_name">
             <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_input_name"
-                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_input_name" onclick="setAnchor('#tests_items_allOf_i4_then_input_name')"><span class="property-name">name</span></button>
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_name"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_name" onclick="setAnchor('#tests_items_allOf_i0_then_input_name')"><span class="property-name">name</span></button>
             </h2>
         </div>
 
-        <div id="tests_items_allOf_i4_then_input_name"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_input_name"
-             data-parent="#accordiontests_items_allOf_i4_then_input_name">
+        <div id="tests_items_allOf_i0_then_input_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_name"
+             data-parent="#accordiontests_items_allOf_i0_then_input_name">
             <div class="card-body pl-5">
 
     <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
@@ -1291,22 +2129,24 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
 </div>
-<div class="accordion" id="accordiontests_items_allOf_i4_then_input_version">
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_version">
     <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i4_then_input_version">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_version">
             <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_input_version"
-                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_input_version" onclick="setAnchor('#tests_items_allOf_i4_then_input_version')"><span class="property-name">version</span></button>
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_version"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_version" onclick="setAnchor('#tests_items_allOf_i0_then_input_version')"><span class="property-name">version</span></button>
             </h2>
         </div>
 
-        <div id="tests_items_allOf_i4_then_input_version"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_input_version"
-             data-parent="#accordiontests_items_allOf_i4_then_input_version">
+        <div id="tests_items_allOf_i0_then_input_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_version"
+             data-parent="#accordiontests_items_allOf_i0_then_input_version">
             <div class="card-body pl-5">
 
     <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
@@ -1318,22 +2158,24 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
 </div>
-<div class="accordion" id="accordiontests_items_allOf_i4_then_input_qualifiers">
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_qualifiers">
     <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i4_then_input_qualifiers">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_qualifiers">
             <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_input_qualifiers"
-                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_input_qualifiers" onclick="setAnchor('#tests_items_allOf_i4_then_input_qualifiers')"><span class="property-name">qualifiers</span></button>
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_qualifiers" onclick="setAnchor('#tests_items_allOf_i0_then_input_qualifiers')"><span class="property-name">qualifiers</span></button>
             </h2>
         </div>
 
-        <div id="tests_items_allOf_i4_then_input_qualifiers"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_input_qualifiers"
-             data-parent="#accordiontests_items_allOf_i4_then_input_qualifiers">
+        <div id="tests_items_allOf_i0_then_input_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_qualifiers"
+             data-parent="#accordiontests_items_allOf_i0_then_input_qualifiers">
             <div class="card-body pl-5">
 
     <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
@@ -1345,22 +2187,24 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
 </div>
-<div class="accordion" id="accordiontests_items_allOf_i4_then_input_subpath">
+<div class="accordion" id="accordiontests_items_allOf_i0_then_input_subpath">
     <div class="card">
-        <div class="card-header" id="headingtests_items_allOf_i4_then_input_subpath">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_input_subpath">
             <h2 class="mb-0">
-                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_input_subpath"
-                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_input_subpath" onclick="setAnchor('#tests_items_allOf_i4_then_input_subpath')"><span class="property-name">subpath</span></button>
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_input_subpath"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_input_subpath" onclick="setAnchor('#tests_items_allOf_i0_then_input_subpath')"><span class="property-name">subpath</span></button>
             </h2>
         </div>
 
-        <div id="tests_items_allOf_i4_then_input_subpath"
-             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_input_subpath"
-             data-parent="#accordiontests_items_allOf_i4_then_input_subpath">
+        <div id="tests_items_allOf_i0_then_input_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_input_subpath"
+             data-parent="#accordiontests_items_allOf_i0_then_input_subpath">
             <div class="card-body pl-5">
 
     <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
@@ -1369,6 +2213,456 @@
         
 
         
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_message" onclick="setAnchor('#tests_items_allOf_i0_then_expected_message')"><span class="property-name">expected_message</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i0_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Optional message describing required normalization of an input.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i0_then_expected_output">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i0_then_expected_output">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i0_then_expected_output"
+                        aria-expanded="" aria-controls="tests_items_allOf_i0_then_expected_output" onclick="setAnchor('#tests_items_allOf_i0_then_expected_output')"><span class="property-name">expected_output</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i0_then_expected_output"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i0_then_expected_output"
+             data-parent="#accordiontests_items_allOf_i0_then_expected_output">
+            <div class="card-body pl-5">
+
+    <h4>Expected valid PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>Test output in the format of a valid PURL string.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div>
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_allOf_i1" role="tabpanel">
+            
+
+    <h4>parse-success</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<h2 class="handle">
+    <label>Conditional Subschema</label>
+</h2>
+<p>If the conditions in the "If" tab are respected, then the conditions in the "Then" tab should be respected.
+    Otherwise, the conditions in the "Else" tab should be respected.</p>
+<ul class="nav nav-tabs" id="tests_items_allOf_i1_condition_tabs" role="tablist">
+    
+    <li class="nav-item">
+        <a class="nav-link active"
+           id="tests_items_allOf_i1_if" data-toggle="tab" href="#tab-pane_tests_items_allOf_i1_if" role="tab"
+           onclick="setAnchor('#tests_items_allOf_i1_if')"
+        >If</a>
+    </li>
+
+    
+        
+        <li class="nav-item">
+            <a class="nav-link"
+               id="tests_items_allOf_i1_then" data-toggle="tab" href="#tab-pane_tests_items_allOf_i1_then" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i1_then')"
+            >Then</a>
+        </li></ul>
+
+<div class="tab-content card">
+    
+    <div class="tab-pane fade card-body active show"
+         id="tab-pane_tests_items_allOf_i1_if" role="tabpanel">
+        
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i1_if_test_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_if_test_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_if_test_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_if_test_type" onclick="setAnchor('#tests_items_allOf_i1_if_test_type')"><span class="property-name">test_type</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_if_test_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_if_test_type"
+             data-parent="#accordiontests_items_allOf_i1_if_test_type">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i1_if_test_type_const">Specific value: <code>"parse"</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_if_expected_failure">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_if_expected_failure">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_if_expected_failure"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_if_expected_failure" onclick="setAnchor('#tests_items_allOf_i1_if_expected_failure')"><span class="property-name">expected_failure</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_if_expected_failure"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_if_expected_failure"
+             data-parent="#accordiontests_items_allOf_i1_if_expected_failure">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i1_if_expected_failure_const">Specific value: <code>false</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    
+        
+        <div class="tab-pane fade card-body"
+             id="tab-pane_tests_items_allOf_i1_then" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i1_then_input">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_input">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_input"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_input" onclick="setAnchor('#tests_items_allOf_i1_then_input')"><span class="property-name">input</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_input"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_input"
+             data-parent="#accordiontests_items_allOf_i1_then_input">
+            <div class="card-body pl-5">
+
+    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>A PURL string to use as a test input (valid or not).</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_message" onclick="setAnchor('#tests_items_allOf_i1_then_expected_message')"><span class="property-name">expected_message</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Optional message describing required normalization of an input.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output')"><span class="property-name">expected_output</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output">
+            <div class="card-body pl-5">
+
+    <h4>Expected output decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Test output as an object of decoded PURL components, unless expected_failure is true.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_type" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_type"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_namespace"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_namespace" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_namespace"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_name"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_name" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_name"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_version"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_version" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_version"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_qualifiers" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_qualifiers"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i1_then_expected_output_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i1_then_expected_output_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i1_then_expected_output_subpath"
+                        aria-expanded="" aria-controls="tests_items_allOf_i1_then_expected_output_subpath" onclick="setAnchor('#tests_items_allOf_i1_then_expected_output_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i1_then_expected_output_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i1_then_expected_output_subpath"
+             data-parent="#accordiontests_items_allOf_i1_then_expected_output_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
         
 
         
@@ -1387,16 +2681,1000 @@
         
 
         
-        </div></div></div>
-        <div class="enum-value">
-    <h4>The following properties are required:</h4>
-    <ul class="list-group"><li class="list-group-item required-property">input</li></ul>
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_allOf_i2" role="tabpanel">
+            
+
+    <h4>validate-success</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<h2 class="handle">
+    <label>Conditional Subschema</label>
+</h2>
+<p>If the conditions in the "If" tab are respected, then the conditions in the "Then" tab should be respected.
+    Otherwise, the conditions in the "Else" tab should be respected.</p>
+<ul class="nav nav-tabs" id="tests_items_allOf_i2_condition_tabs" role="tablist">
+    
+    <li class="nav-item">
+        <a class="nav-link active"
+           id="tests_items_allOf_i2_if" data-toggle="tab" href="#tab-pane_tests_items_allOf_i2_if" role="tab"
+           onclick="setAnchor('#tests_items_allOf_i2_if')"
+        >If</a>
+    </li>
+
+    
+        
+        <li class="nav-item">
+            <a class="nav-link"
+               id="tests_items_allOf_i2_then" data-toggle="tab" href="#tab-pane_tests_items_allOf_i2_then" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i2_then')"
+            >Then</a>
+        </li></ul>
+
+<div class="tab-content card">
+    
+    <div class="tab-pane fade card-body active show"
+         id="tab-pane_tests_items_allOf_i2_if" role="tabpanel">
+        
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i2_if_test_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i2_if_test_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i2_if_test_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i2_if_test_type" onclick="setAnchor('#tests_items_allOf_i2_if_test_type')"><span class="property-name">test_type</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i2_if_test_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i2_if_test_type"
+             data-parent="#accordiontests_items_allOf_i2_if_test_type">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i2_if_test_type_const">Specific value: <code>"validate"</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i2_if_expected_failure">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i2_if_expected_failure">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i2_if_expected_failure"
+                        aria-expanded="" aria-controls="tests_items_allOf_i2_if_expected_failure" onclick="setAnchor('#tests_items_allOf_i2_if_expected_failure')"><span class="property-name">expected_failure</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i2_if_expected_failure"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i2_if_expected_failure"
+             data-parent="#accordiontests_items_allOf_i2_if_expected_failure">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i2_if_expected_failure_const">Specific value: <code>false</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
     </div>
 
+    
+        
+        <div class="tab-pane fade card-body"
+             id="tab-pane_tests_items_allOf_i2_then" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
         
         
 
         
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i2_then_input">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i2_then_input">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i2_then_input"
+                        aria-expanded="" aria-controls="tests_items_allOf_i2_then_input" onclick="setAnchor('#tests_items_allOf_i2_then_input')"><span class="property-name">input</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i2_then_input"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i2_then_input"
+             data-parent="#accordiontests_items_allOf_i2_then_input">
+            <div class="card-body pl-5">
+
+    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>A PURL string to use as a test input (valid or not).</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i2_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i2_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i2_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i2_then_expected_message" onclick="setAnchor('#tests_items_allOf_i2_then_expected_message')"><span class="property-name">expected_message</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i2_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i2_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i2_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Optional message describing required normalization of an input.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i2_then_expected_output">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i2_then_expected_output">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i2_then_expected_output"
+                        aria-expanded="" aria-controls="tests_items_allOf_i2_then_expected_output" onclick="setAnchor('#tests_items_allOf_i2_then_expected_output')"><span class="property-name">expected_output</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i2_then_expected_output"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i2_then_expected_output"
+             data-parent="#accordiontests_items_allOf_i2_then_expected_output">
+            <div class="card-body pl-5">
+
+    <h4>Expected valid PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>Test output in the format of a valid PURL string.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div>
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_allOf_i3" role="tabpanel">
+            
+
+    <h4>build-failure</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<h2 class="handle">
+    <label>Conditional Subschema</label>
+</h2>
+<p>If the conditions in the "If" tab are respected, then the conditions in the "Then" tab should be respected.
+    Otherwise, the conditions in the "Else" tab should be respected.</p>
+<ul class="nav nav-tabs" id="tests_items_allOf_i3_condition_tabs" role="tablist">
+    
+    <li class="nav-item">
+        <a class="nav-link active"
+           id="tests_items_allOf_i3_if" data-toggle="tab" href="#tab-pane_tests_items_allOf_i3_if" role="tab"
+           onclick="setAnchor('#tests_items_allOf_i3_if')"
+        >If</a>
+    </li>
+
+    
+        
+        <li class="nav-item">
+            <a class="nav-link"
+               id="tests_items_allOf_i3_then" data-toggle="tab" href="#tab-pane_tests_items_allOf_i3_then" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i3_then')"
+            >Then</a>
+        </li></ul>
+
+<div class="tab-content card">
+    
+    <div class="tab-pane fade card-body active show"
+         id="tab-pane_tests_items_allOf_i3_if" role="tabpanel">
+        
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i3_if_test_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_if_test_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_if_test_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_if_test_type" onclick="setAnchor('#tests_items_allOf_i3_if_test_type')"><span class="property-name">test_type</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_if_test_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_if_test_type"
+             data-parent="#accordiontests_items_allOf_i3_if_test_type">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i3_if_test_type_const">Specific value: <code>"build"</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_if_expected_failure">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_if_expected_failure">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_if_expected_failure"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_if_expected_failure" onclick="setAnchor('#tests_items_allOf_i3_if_expected_failure')"><span class="property-name">expected_failure</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_if_expected_failure"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_if_expected_failure"
+             data-parent="#accordiontests_items_allOf_i3_if_expected_failure">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i3_if_expected_failure_const">Specific value: <code>true</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    
+        
+        <div class="tab-pane fade card-body"
+             id="tab-pane_tests_items_allOf_i3_then" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input" onclick="setAnchor('#tests_items_allOf_i3_then_input')"><span class="property-name">input</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input"
+             data-parent="#accordiontests_items_allOf_i3_then_input">
+            <div class="card-body pl-5">
+
+    <h4>Expected input of  decoded PURL components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Test input as an object of decoded PURL components, unless expected_failure=true.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_type" onclick="setAnchor('#tests_items_allOf_i3_then_input_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_type"
+             data-parent="#accordiontests_items_allOf_i3_then_input_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_namespace"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_namespace" onclick="setAnchor('#tests_items_allOf_i3_then_input_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_namespace"
+             data-parent="#accordiontests_items_allOf_i3_then_input_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_name"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_name" onclick="setAnchor('#tests_items_allOf_i3_then_input_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_name"
+             data-parent="#accordiontests_items_allOf_i3_then_input_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_version"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_version" onclick="setAnchor('#tests_items_allOf_i3_then_input_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_version"
+             data-parent="#accordiontests_items_allOf_i3_then_input_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_qualifiers" onclick="setAnchor('#tests_items_allOf_i3_then_input_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_qualifiers"
+             data-parent="#accordiontests_items_allOf_i3_then_input_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_input_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_input_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_input_subpath"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_input_subpath" onclick="setAnchor('#tests_items_allOf_i3_then_input_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_input_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_input_subpath"
+             data-parent="#accordiontests_items_allOf_i3_then_input_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i3_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i3_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i3_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i3_then_expected_message" onclick="setAnchor('#tests_items_allOf_i3_then_expected_message')"><span class="property-name">expected_message</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i3_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i3_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i3_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>The reason why a test failed or another message about the test result.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div>
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_allOf_i4" role="tabpanel">
+            
+
+    <h4>parse-failure</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<h2 class="handle">
+    <label>Conditional Subschema</label>
+</h2>
+<p>If the conditions in the "If" tab are respected, then the conditions in the "Then" tab should be respected.
+    Otherwise, the conditions in the "Else" tab should be respected.</p>
+<ul class="nav nav-tabs" id="tests_items_allOf_i4_condition_tabs" role="tablist">
+    
+    <li class="nav-item">
+        <a class="nav-link active"
+           id="tests_items_allOf_i4_if" data-toggle="tab" href="#tab-pane_tests_items_allOf_i4_if" role="tab"
+           onclick="setAnchor('#tests_items_allOf_i4_if')"
+        >If</a>
+    </li>
+
+    
+        
+        <li class="nav-item">
+            <a class="nav-link"
+               id="tests_items_allOf_i4_then" data-toggle="tab" href="#tab-pane_tests_items_allOf_i4_then" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i4_then')"
+            >Then</a>
+        </li></ul>
+
+<div class="tab-content card">
+    
+    <div class="tab-pane fade card-body active show"
+         id="tab-pane_tests_items_allOf_i4_if" role="tabpanel">
+        
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i4_if_test_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i4_if_test_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_if_test_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i4_if_test_type" onclick="setAnchor('#tests_items_allOf_i4_if_test_type')"><span class="property-name">test_type</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i4_if_test_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_if_test_type"
+             data-parent="#accordiontests_items_allOf_i4_if_test_type">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i4_if_test_type_const">Specific value: <code>"parse"</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i4_if_expected_failure">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i4_if_expected_failure">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_if_expected_failure"
+                        aria-expanded="" aria-controls="tests_items_allOf_i4_if_expected_failure" onclick="setAnchor('#tests_items_allOf_i4_if_expected_failure')"><span class="property-name">expected_failure</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i4_if_expected_failure"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_if_expected_failure"
+             data-parent="#accordiontests_items_allOf_i4_if_expected_failure">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i4_if_expected_failure_const">Specific value: <code>true</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    
+        
+        <div class="tab-pane fade card-body"
+             id="tab-pane_tests_items_allOf_i4_then" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i4_then_input">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i4_then_input">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_input"
+                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_input" onclick="setAnchor('#tests_items_allOf_i4_then_input')"><span class="property-name">input</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i4_then_input"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_input"
+             data-parent="#accordiontests_items_allOf_i4_then_input">
+            <div class="card-body pl-5">
+
+    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>A PURL string to use as a test input (valid or not).</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i4_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i4_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i4_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i4_then_expected_message" onclick="setAnchor('#tests_items_allOf_i4_then_expected_message')"><span class="property-name">expected_message</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i4_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i4_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i4_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>The reason why a test failed or another message about the test result.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div>
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_allOf_i5" role="tabpanel">
+            
+
+    <h4>validate-failure</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<h2 class="handle">
+    <label>Conditional Subschema</label>
+</h2>
+<p>If the conditions in the "If" tab are respected, then the conditions in the "Then" tab should be respected.
+    Otherwise, the conditions in the "Else" tab should be respected.</p>
+<ul class="nav nav-tabs" id="tests_items_allOf_i5_condition_tabs" role="tablist">
+    
+    <li class="nav-item">
+        <a class="nav-link active"
+           id="tests_items_allOf_i5_if" data-toggle="tab" href="#tab-pane_tests_items_allOf_i5_if" role="tab"
+           onclick="setAnchor('#tests_items_allOf_i5_if')"
+        >If</a>
+    </li>
+
+    
+        
+        <li class="nav-item">
+            <a class="nav-link"
+               id="tests_items_allOf_i5_then" data-toggle="tab" href="#tab-pane_tests_items_allOf_i5_then" role="tab"
+               onclick="setAnchor('#tests_items_allOf_i5_then')"
+            >Then</a>
+        </li></ul>
+
+<div class="tab-content card">
+    
+    <div class="tab-pane fade card-body active show"
+         id="tab-pane_tests_items_allOf_i5_if" role="tabpanel">
+        
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i5_if_test_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i5_if_test_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i5_if_test_type"
+                        aria-expanded="" aria-controls="tests_items_allOf_i5_if_test_type" onclick="setAnchor('#tests_items_allOf_i5_if_test_type')"><span class="property-name">test_type</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i5_if_test_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i5_if_test_type"
+             data-parent="#accordiontests_items_allOf_i5_if_test_type">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i5_if_test_type_const">Specific value: <code>"validate"</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i5_if_expected_failure">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i5_if_expected_failure">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i5_if_expected_failure"
+                        aria-expanded="" aria-controls="tests_items_allOf_i5_if_expected_failure" onclick="setAnchor('#tests_items_allOf_i5_if_expected_failure')"><span class="property-name">expected_failure</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i5_if_expected_failure"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i5_if_expected_failure"
+             data-parent="#accordiontests_items_allOf_i5_if_expected_failure">
+            <div class="card-body pl-5">
+
+    <span class="badge badge-dark value-type">Type: const</span><br/>
+<span class="const-value" id="tests_items_allOf_i5_if_expected_failure_const">Specific value: <code>true</code></span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+    
+        
+        <div class="tab-pane fade card-body"
+             id="tab-pane_tests_items_allOf_i5_then" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: object</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_allOf_i5_then_input">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i5_then_input">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i5_then_input"
+                        aria-expanded="" aria-controls="tests_items_allOf_i5_then_input" onclick="setAnchor('#tests_items_allOf_i5_then_input')"><span class="property-name">input</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i5_then_input"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i5_then_input"
+             data-parent="#accordiontests_items_allOf_i5_then_input">
+            <div class="card-body pl-5">
+
+    <h4>Input test PURL</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>A PURL string to use as a test input (valid or not).</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_allOf_i5_then_expected_message">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_allOf_i5_then_expected_message">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_allOf_i5_then_expected_message"
+                        aria-expanded="" aria-controls="tests_items_allOf_i5_then_expected_message" onclick="setAnchor('#tests_items_allOf_i5_then_expected_message')"><span class="property-name">expected_message</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_allOf_i5_then_expected_message"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_allOf_i5_then_expected_message"
+             data-parent="#accordiontests_items_allOf_i5_then_expected_message">
+            <div class="card-body pl-5">
+
+    <h4>Expected test message</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>The reason why a test failed or another message about the test result.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div>
+        
+
+        
+        
+
+        
+
+        
+        </div></div></div>
+        
+
+        
+        
+
+        
+
+        
+
+        <h4 class="mb-3 mt-5">PURL test properties</h4>
+        
+<div class="accordion" id="accordiontests_items_test_case_id">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_test_case_id">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_test_case_id"
+                        aria-expanded="" aria-controls="tests_items_test_case_id" onclick="setAnchor('#tests_items_test_case_id')"><span class="property-name">test_case_id</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_test_case_id"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_test_case_id"
+             data-parent="#accordiontests_items_test_case_id">
+            <div class="card-body pl-5">
+
+    <h4>Test case identifier</h4><span class="badge badge-dark value-type">Type: string</span><br/>
+<span class="description"><p>An identifer for each test case in a *-test.json test file, unique within that file, with the form &lt;test-level/type&gt;-nnn, where &lt;test-level/type&gt; is the name of the test file followed by a sequential number of at least three digits, assigned according to the current order of the test cases in that test file.</p>
+</span><span class="pattern-value" id="tests_items_test_case_id_pattern">Must match regular expression: <code>^[a-z][a-z0-9.-]*-[0-9]{3,}$</code></span>
+        
+
+        
+        
+
+        <br/>
+<div class="badge badge-secondary">Examples:</div>
+<br/><div id="tests_items_test_case_id_ex1" class="jumbotron examples"><div class="highlight"><pre><span></span><span class="s2">&quot;pypi-001&quot;</span>
+</pre></div>
+</div><div id="tests_items_test_case_id_ex2" class="jumbotron examples"><div class="highlight"><pre><span></span><span class="s2">&quot;vscode-extension-007&quot;</span>
+</pre></div>
+</div>
+
+        
+            </div>
+        </div>
+    </div>
+</div>
 <div class="accordion" id="accordiontests_items_description">
     <div class="card">
         <div class="card-header" id="headingtests_items_description">
@@ -1417,6 +3695,8 @@
         
 
         
+        
+
         
 
         
@@ -1454,6 +3734,8 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
@@ -1477,16 +3759,1007 @@
 </span><div class="enum-value" id="tests_items_test_type_enum">
             <h4>Must be one of:</h4>
             <ul class="list-group"><li class="list-group-item enum-item"><strong>"build"</strong>
-                        : <p>A test to build a canonical PURL output string from an input of decoded PURL components.</p>
+                        : <p>A test to build a valid PURL output string from an input of decoded PURL components.</p>
 </li><li class="list-group-item enum-item"><strong>"parse"</strong>
                         : <p>A test to parse a PURL input string into a set of decoded components.</p>
 </li><li class="list-group-item enum-item"><strong>"validate"</strong>
-                        : <p>A test to validate whether a PURL input string is in canonical form.</p>
+                        : <p>A test to validate whether a PURL input string is in valid form.</p>
 </li></ul>
             </div>
         
 
         
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input"
+                        aria-expanded="" aria-controls="tests_items_input" onclick="setAnchor('#tests_items_input')"><span class="property-name">input</span> <span class="badge badge-warning required-property">Required</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input"
+             data-parent="#accordiontests_items_input">
+            <div class="card-body pl-5">
+
+    <h4>Input test PURL</h4><br/>
+<span class="description"><p>A PURL string, or object of decoded PURL components, to use as a test input (valid or not).</p>
+</span><div class="any-of-value" id="tests_items_input_anyOf"><!-- <h2 class="handle">
+  <label>Any of</label>
+</h2><ul class="nav nav-tabs" id="tabstests_items_input_anyOf_anyOf" role="tablist"><li class="nav-item">
+            <a class="nav-link active anyOf-option"
+               id="tests_items_input_anyOf_i0" data-toggle="tab" href="#tab-pane_tests_items_input_anyOf_i0" role="tab"
+               onclick="setAnchor('#tests_items_input_anyOf_i0')"
+            >Option 1</a>
+        </li><li class="nav-item">
+            <a class="nav-link anyOf-option"
+               id="tests_items_input_anyOf_i1" data-toggle="tab" href="#tab-pane_tests_items_input_anyOf_i1" role="tab"
+               onclick="setAnchor('#tests_items_input_anyOf_i1')"
+            >PURL decoded components</a>
+        </li></ul>
+<div class="tab-content card"><div class="tab-pane fade card-body active show"
+             id="tab-pane_tests_items_input_anyOf_i0" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: string</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_input_anyOf_i1" role="tabpanel">
+            
+
+    <h4>PURL decoded components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Individual decoded PURL components to use as a test input or expected output.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_type"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_type" onclick="setAnchor('#tests_items_input_anyOf_i1_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_type"
+             data-parent="#accordiontests_items_input_anyOf_i1_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_namespace"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_namespace" onclick="setAnchor('#tests_items_input_anyOf_i1_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_namespace"
+             data-parent="#accordiontests_items_input_anyOf_i1_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_name"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_name" onclick="setAnchor('#tests_items_input_anyOf_i1_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_name"
+             data-parent="#accordiontests_items_input_anyOf_i1_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_version"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_version" onclick="setAnchor('#tests_items_input_anyOf_i1_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_version"
+             data-parent="#accordiontests_items_input_anyOf_i1_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_qualifiers" onclick="setAnchor('#tests_items_input_anyOf_i1_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_qualifiers"
+             data-parent="#accordiontests_items_input_anyOf_i1_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_subpath"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_subpath" onclick="setAnchor('#tests_items_input_anyOf_i1_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_subpath"
+             data-parent="#accordiontests_items_input_anyOf_i1_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div> -->
+    <h2 class="handle">
+  <label>Any of</label>
+</h2><!---->
+
+<ul class="nav nav-tabs" id="tabstests_items_input_anyOf_anyOf" role="tablist"><li class="nav-item">
+            <a class="nav-link active anyOf-option"
+               id="tests_items_input_anyOf_i0" data-toggle="tab" href="#tab-pane_tests_items_input_anyOf_i0" role="tab"
+               onclick="setAnchor('#tests_items_input_anyOf_i0')"
+
+            >Option 1</a>
+
+            <!-- >Option 1</a> -->
+        </li><li class="nav-item">
+            <a class="nav-link anyOf-option"
+               id="tests_items_input_anyOf_i1" data-toggle="tab" href="#tab-pane_tests_items_input_anyOf_i1" role="tab"
+               onclick="setAnchor('#tests_items_input_anyOf_i1')"
+
+            >PURL decoded components</a>
+
+            <!-- >PURL decoded components</a> -->
+        </li></ul>
+<div class="tab-content card"><div class="tab-pane fade card-body active show"
+             id="tab-pane_tests_items_input_anyOf_i0" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: string</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_input_anyOf_i1" role="tabpanel">
+            
+
+    <h4>PURL decoded components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Individual decoded PURL components to use as a test input or expected output.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_type"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_type" onclick="setAnchor('#tests_items_input_anyOf_i1_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_type"
+             data-parent="#accordiontests_items_input_anyOf_i1_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_namespace"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_namespace" onclick="setAnchor('#tests_items_input_anyOf_i1_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_namespace"
+             data-parent="#accordiontests_items_input_anyOf_i1_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_name"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_name" onclick="setAnchor('#tests_items_input_anyOf_i1_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_name"
+             data-parent="#accordiontests_items_input_anyOf_i1_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_version"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_version" onclick="setAnchor('#tests_items_input_anyOf_i1_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_version"
+             data-parent="#accordiontests_items_input_anyOf_i1_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_qualifiers" onclick="setAnchor('#tests_items_input_anyOf_i1_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_qualifiers"
+             data-parent="#accordiontests_items_input_anyOf_i1_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_input_anyOf_i1_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_input_anyOf_i1_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_input_anyOf_i1_subpath"
+                        aria-expanded="" aria-controls="tests_items_input_anyOf_i1_subpath" onclick="setAnchor('#tests_items_input_anyOf_i1_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_input_anyOf_i1_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_input_anyOf_i1_subpath"
+             data-parent="#accordiontests_items_input_anyOf_i1_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div></div></div>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output"
+                        aria-expanded="" aria-controls="tests_items_expected_output" onclick="setAnchor('#tests_items_expected_output')"><span class="property-name">expected_output</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output"
+             data-parent="#accordiontests_items_expected_output">
+            <div class="card-body pl-5">
+
+    <h4>Output test PURL</h4><br/>
+<span class="description"><p>Test output in the format of a valid PURL string, or an object of decoded PURL components, unless expected_failure is true.</p>
+</span><div class="any-of-value" id="tests_items_expected_output_anyOf"><!-- <h2 class="handle">
+  <label>Any of</label>
+</h2><ul class="nav nav-tabs" id="tabstests_items_expected_output_anyOf_anyOf" role="tablist"><li class="nav-item">
+            <a class="nav-link active anyOf-option"
+               id="tests_items_expected_output_anyOf_i0" data-toggle="tab" href="#tab-pane_tests_items_expected_output_anyOf_i0" role="tab"
+               onclick="setAnchor('#tests_items_expected_output_anyOf_i0')"
+            >Option 1</a>
+        </li><li class="nav-item">
+            <a class="nav-link anyOf-option"
+               id="tests_items_expected_output_anyOf_i1" data-toggle="tab" href="#tab-pane_tests_items_expected_output_anyOf_i1" role="tab"
+               onclick="setAnchor('#tests_items_expected_output_anyOf_i1')"
+            >PURL decoded components</a>
+        </li><li class="nav-item">
+            <a class="nav-link anyOf-option"
+               id="tests_items_expected_output_anyOf_i2" data-toggle="tab" href="#tab-pane_tests_items_expected_output_anyOf_i2" role="tab"
+               onclick="setAnchor('#tests_items_expected_output_anyOf_i2')"
+            >Option 3</a>
+        </li></ul>
+<div class="tab-content card"><div class="tab-pane fade card-body active show"
+             id="tab-pane_tests_items_expected_output_anyOf_i0" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: string</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_expected_output_anyOf_i1" role="tabpanel">
+            
+
+    <h4>PURL decoded components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Individual decoded PURL components to use as a test input or expected output.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_type"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_type" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_type"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_namespace"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_namespace" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_namespace"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_name"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_name" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_name"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_version"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_version" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_version"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_qualifiers" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_qualifiers"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_subpath"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_subpath" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_subpath"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_expected_output_anyOf_i2" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: null</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+        </div></div> -->
+    <h2 class="handle">
+  <label>Any of</label>
+</h2><!---->
+
+<ul class="nav nav-tabs" id="tabstests_items_expected_output_anyOf_anyOf" role="tablist"><li class="nav-item">
+            <a class="nav-link active anyOf-option"
+               id="tests_items_expected_output_anyOf_i0" data-toggle="tab" href="#tab-pane_tests_items_expected_output_anyOf_i0" role="tab"
+               onclick="setAnchor('#tests_items_expected_output_anyOf_i0')"
+
+            >Option 1</a>
+
+            <!-- >Option 1</a> -->
+        </li><li class="nav-item">
+            <a class="nav-link anyOf-option"
+               id="tests_items_expected_output_anyOf_i1" data-toggle="tab" href="#tab-pane_tests_items_expected_output_anyOf_i1" role="tab"
+               onclick="setAnchor('#tests_items_expected_output_anyOf_i1')"
+
+            >PURL decoded components</a>
+
+            <!-- >PURL decoded components</a> -->
+        </li><li class="nav-item">
+            <a class="nav-link anyOf-option"
+               id="tests_items_expected_output_anyOf_i2" data-toggle="tab" href="#tab-pane_tests_items_expected_output_anyOf_i2" role="tab"
+               onclick="setAnchor('#tests_items_expected_output_anyOf_i2')"
+
+            >Option 3</a>
+
+            <!-- >Option 3</a> -->
+        </li></ul>
+<div class="tab-content card"><div class="tab-pane fade card-body active show"
+             id="tab-pane_tests_items_expected_output_anyOf_i0" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: string</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_expected_output_anyOf_i1" role="tabpanel">
+            
+
+    <h4>PURL decoded components</h4><span class="badge badge-dark value-type">Type: object</span><br/>
+<span class="description"><p>Individual decoded PURL components to use as a test input or expected output.</p>
+</span>
+
+     <span class="badge badge-info no-additional">No Additional Properties</span>
+        
+
+        
+        
+
+        
+
+        
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_type">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_type">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_type"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_type" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_type')"><span class="property-name">type</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_type"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_type"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_type">
+            <div class="card-body pl-5">
+
+    <h4>PURL type</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL type component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_namespace">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_namespace">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_namespace"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_namespace" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_namespace')"><span class="property-name">namespace</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_namespace"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_namespace"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_namespace">
+            <div class="card-body pl-5">
+
+    <h4>PURL namespace</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL namespace decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_name">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_name">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_name"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_name" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_name')"><span class="property-name">name</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_name"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_name"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_name">
+            <div class="card-body pl-5">
+
+    <h4>PURL name</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL name decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_version">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_version">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_version"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_version" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_version')"><span class="property-name">version</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_version"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_version"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_version">
+            <div class="card-body pl-5">
+
+    <h4>PURL version</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL version decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_qualifiers">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_qualifiers">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_qualifiers"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_qualifiers" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_qualifiers')"><span class="property-name">qualifiers</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_qualifiers"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_qualifiers"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_qualifiers">
+            <div class="card-body pl-5">
+
+    <h4>PURL qualifiers</h4><span class="badge badge-dark value-type">Type: object or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL qualifiers decoded component as an object.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion" id="accordiontests_items_expected_output_anyOf_i1_subpath">
+    <div class="card">
+        <div class="card-header" id="headingtests_items_expected_output_anyOf_i1_subpath">
+            <h2 class="mb-0">
+                <button class="btn btn-link property-name-button" type="button" data-toggle="collapse" data-target="#tests_items_expected_output_anyOf_i1_subpath"
+                        aria-expanded="" aria-controls="tests_items_expected_output_anyOf_i1_subpath" onclick="setAnchor('#tests_items_expected_output_anyOf_i1_subpath')"><span class="property-name">subpath</span></button>
+            </h2>
+        </div>
+
+        <div id="tests_items_expected_output_anyOf_i1_subpath"
+             class="collapse property-definition-div" aria-labelledby="headingtests_items_expected_output_anyOf_i1_subpath"
+             data-parent="#accordiontests_items_expected_output_anyOf_i1_subpath">
+            <div class="card-body pl-5">
+
+    <h4>PURL subpath</h4><span class="badge badge-dark value-type">Type: string or null</span> <span class="badge badge-success default-value">Default: null</span><br/>
+<span class="description"><p>Package-URL subpath decoded component.</p>
+</span>
+        
+
+        
+        
+
+        
+
+        
+            </div>
+        </div>
+    </div>
+</div>
+        </div><div class="tab-pane fade card-body "
+             id="tab-pane_tests_items_expected_output_anyOf_i2" role="tabpanel">
+            
+
+    <span class="badge badge-dark value-type">Type: null</span><br/>
+
+        
+
+        
+        
+
+        
+
+        
+        </div></div></div>
+        
+
+        
+        
+
         
 
         
@@ -1517,6 +4790,8 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
@@ -1544,18 +4819,22 @@
         
 
         
+
+        
             </div>
         </div>
     </div>
 </div>
         </div>
     </div>
+
+        
             </div>
         </div>
     </div>
 </div>
 
     <footer>
-        <p class="generated-by-footer">Generated using <a href="https://github.com/coveooss/json-schema-for-humans">json-schema-for-humans</a> on 2026-09-30 at 15:28:31 -0700</p>
+        <p class="generated-by-footer">Generated using <a href="https://github.com/coveooss/json-schema-for-humans">json-schema-for-humans</a> on 2026-12-09 at 16:35:32 -0800</p>
     </footer></body>
 </html>
