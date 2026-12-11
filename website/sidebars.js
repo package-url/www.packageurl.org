@@ -16,7 +16,7 @@ const sidebars = {
                 'purl/how-to-parse',
             ],
         },
-        'purl/purl-types'
+        'purl/purl-types',
         {
             type: 'category',
             label: 'Tests',
