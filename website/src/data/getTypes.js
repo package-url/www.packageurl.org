@@ -201,6 +201,11 @@ export default function getPackages(baseUrl) {
             logo: `${baseUrl}img/vcpkg-mark.svg`,
         },
         {
+            name: "virtual",
+            url: `${baseUrl}docs/purl-spec/types/definitions/virtual-definition`,
+            logo: "n/a",
+        },
+        {
             name: "vscode-extension",
             url: `${baseUrl}docs/purl-spec/types/definitions/vscode-extension-definition`,
             logo: `${baseUrl}img/vscode.svg`,

@@ -83,6 +83,7 @@ const config = {
 
 
                             'purl/tests-folder.md': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,
+                            'purl/test-cases.md': `https://github.com/package-url/purl-spec/blob/main/docs/tests/test-cases.md`,
                             'purl/test-overview.md': `https://github.com/package-url/purl-spec/blob/main/docs/tests/test-overview.md`,
                             'purl/test-suite.md': `https://github.com/package-url/purl-spec/blob/main/docs/tests/test-suite.md`,
                             'purl/test-schema-changes.md': `https://github.com/package-url/purl-spec/blob/main/docs/tests/test-schema-changes.md`,
