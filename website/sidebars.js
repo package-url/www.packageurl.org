@@ -28,6 +28,7 @@ const sidebars = {
             items: [
                 'purl/test-overview',
                 'purl/test-suite',
+                'purl/test-cases',
                 'purl/test-schema-changes',
             ],
         },
