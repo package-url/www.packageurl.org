@@ -11,8 +11,8 @@ const sidebars = {
             },
             collapsed: false,
             items: [
-                'purl/ecma-427_1st-edition',
                 'purl/ecma-427_2nd-edition',
+                'purl/ecma-427_1st-edition',
                 'purl/how-to-build',
                 'purl/how-to-parse',
             ],

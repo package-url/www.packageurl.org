@@ -7,6 +7,20 @@ hide_table_of_contents: false
 
 Stay up to date with important news about the PURL and VERS specifications.
 
+### ECMA-436 1st Edition for VERS approved
+**Date**: December 9, 2026
+
+The new VERS standard [ECMA-436 1st Edition](https://ecma-tc54.github.io/ECMA-xxx-VERS/)
+was approved by the Ecma General Assembly on December 8th, 2026.
+See the VERS pages of this website for more information.
+
+### ECMA-427 2nd Edition for PURL approved
+**Date**: December 9, 2026
+
+The updated PURL standard [ECMA-427 2nd Edition](https://ecma-tc54.github.io/ECMA-427/)
+was approved by the Ecma General Assembly on December 8th, 2026.
+See the PURL pages of this website for more information.
+
 ### ISO starts work on Package-URL (PURL) specification
 **Date**: October 7, 2026
 
