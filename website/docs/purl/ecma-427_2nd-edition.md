@@ -7,9 +7,8 @@ hide_table_of_contents: true
 
 # ECMA-427 2nd Edition
 
-The [ECMA-427 2nd Edition](https://ecma-tc54.github.io/ECMA-427/) standard has
-been approved by Ecma Technical Committee 54 (TC54). It is pending approval by
-the Ecma General Assembly in December 2026.
+The [ECMA-427 2nd Edition](https://ecma-tc54.github.io/ECMA-427/) standard was
+approved by the Ecma General Assembly in December 2026.
 
 The content of **ECMA-427** is a subset of the overall PURL specification but
 its content defines the normative standard. Some elements of the specification
@@ -49,6 +48,10 @@ The key elements of **ECMA-427 2nd Edition** are:
   This informative Annex documents the Augmented Backus-Naur Form (ABNF)
   grammar for PURL strings.
 
-The **ECMA-427** standard is maintained in the [ECMA-427](https://github.com/Ecma-TC54/ECMA-427) repository on GitHub.
+The **ECMA-427** standard is maintained in the [ECMA-427](https://github.com/Ecma-TC54/ECMA-427)
+repository on GitHub.
+
+[ECMA-427 1st Edition](https://ecma-international.org/wp-content/uploads/ECMA-427_1st_edition_december_2025.pdf)
+is available for PDF download from Ecma International.
 
 

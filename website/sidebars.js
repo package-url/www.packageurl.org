@@ -12,11 +12,11 @@ const sidebars = {
             collapsed: false,
             items: [
                 'purl/ecma-427_2nd-edition',
-                'purl/ecma-427_1st-edition',
                 'purl/how-to-build',
                 'purl/how-to-parse',
             ],
         },
+        'purl/purl-types'
         {
             type: 'category',
             label: 'Tests',
@@ -32,8 +32,6 @@ const sidebars = {
                 'purl/test-schema-changes',
             ],
         },
-        'purl/purl-types',
-        'purl/schemas',
     ],
     vers: [
         'vers/introduction',

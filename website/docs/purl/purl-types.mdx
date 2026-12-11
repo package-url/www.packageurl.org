@@ -9,23 +9,23 @@ import TypeGrid from '@site/src/components/TypeGrid';
 
 # PURL Types
 
-## Package-URL type definitions
+## Package-URL `type` definitions
 
 Each package manager, platform, type, or ecosystem has its own conventions
 and protocols to identify, locate, and provision software packages.
 
-The package **type** is the component of a Package-URL that is used to
+The package `type` is the component of a Package-URL that is used to
 capture this information with a short string such as 'maven', 'npm',
 'nuget', 'gem', 'pypi', etc.
 
-PURL type definitions are maintained in a set of JSON Schema files with a
-separate file for each PURL **type**. Each PURL **type** has a corresponding
+PURL `type` definitions are maintained in a set of JSON Schema files with a
+separate file for each PURL `type`. Each PURL `type` has a corresponding
 file of automatically generated documentation. There is also a simple index
-of all currently registered PURL **type**s.
+of all currently registered PURL types`.
 
-## Registered PURL Types
+## Registered PURL types
 
-Click on a **type** in the table to see the documentation for that **type**.
+Click on a `type` in the table to see the documentation for that `type`.
 
 Note: The linked `.md` documentation pages are auto-generated from the PURL
 JSON Schema `*-definition.json` files located in the
@@ -35,36 +35,51 @@ files.
 
 <TypeGrid />
 
-## Where to find PURL type information
+## Where to find PURL `type` information
 
-- In individual JSON files, one for each PURL **type** definition at:
+- In individual JSON files, one for each PURL `type` definition at:
   https://github.com/package-url/purl-spec/tree/main/types
 
-- As Markdown documentation, generated from each PURL **type** JSON
+- As Markdown documentation, generated from each PURL `type` JSON
   definition at:
   https://github.com/package-url/purl-spec/tree/main/docs/types/definitions
 
-- In the JSON Index listing of all registered PURL **type**s at:
+- In the JSON Index listing of all registered PURL `types` at:
   https://github.com/package-url/purl-spec/tree/main/purl-types-index.json
 
-## How PURL Types are maintained
+## How PURL `types` are maintained
 
-PURL **type** definitions are maintained as JSON definition files and JSON
+PURL `type` definitions are maintained as JSON definition files and JSON
 test files in the PURL specification repository. These JSON files serve as
-the source of truth and define the structure of each PURL **type**, including:
+the source of truth and define the structure of each PURL `type`, including:
 
-- **Namespace** and **name** formatting rules
-- Supported **qualifiers**
+- `Namespace` and `name` formatting rules
+- Supported `qualifiers`
 - Repository requirements
-- Mapping of PURL concepts to the native ecosystem concepts
+- Mapping of PURL concepts to native ecosystem concepts
 
-## How to Propose a New PURL Type
+## How to propose a new PURL`type`
 
-To propose a new PURL type, please start by creating an [issue](https://github.com/package-url/purl-spec/issues)
-using the "Register a new PURL type" template in the PURL specification repository.
+To propose a new PURL `type`, please start by creating an [issue](https://github.com/package-url/purl-spec/issues)
+using the "Register a new PURL type" template in the `purl-spec` repository.
 
-You may also want to create a draft PR to document the PURL component definitions.
-Ensure that your PURL component definitions follow the [PURL Type Definition Schema](https://github.com/package-url/purl-spec/blob/main/schemas/purl-type-definition.schema-1.0.json).
+You may also want to create a draft PR to document the PURL
+component definitions. Ensure that your PURL component definitions follow the
+[PURL Type Definition Schema](https://www.packageurl.org/purl-schemas/purl-type-definition.schema-1.1.json).
 See also the [ECMA-427 Core Specification](https://ecma-tc54.github.io/ECMA-427/#sec-purl-specification).
 
-*Additional instructions to follow.*
+## PURL `type` definition schema
+
+The PURL `type` definition schema is the reference data model that is
+used to define PURL types in a structured way. Each PURL 'type' is specified
+in a JSON document that matches this schema. These JSON documents are then
+used to generate PURL type documentation and to support PURL libraries and
+tools so that they can more easily parse, build, and validate PURLs by `type`
+in a consistent and standardized manner across programming languages and
+technology stacks.
+
+You can use the following links to view the JSON Schema file directly or
+view an Interactive HTML version created with [JSON Schema for Humans](https://github.com/coveooss/json-schema-for-humans).
+
+- <a href="https://www.packageurl.org/purl-schemas/purl-type-definition.schema-1.1.json" target="_blank">JSON Schema</a> `↗`
+- <a href="/interactive_schemas/purl-type-definition.schema-1.1.html" target="_blank">Interactive HTML</a> `↗`
