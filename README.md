@@ -3,8 +3,6 @@
 ## Overview
 This is the repository for the Package-URL public website. It is based on
 [Docusaurus](https://docusaurus.io/docs).
-This website is currently in an Alpha phase with the primary focus on content
-over format.
 
 We value contributions from members of the community.  You can always suggest
 a new feature or a change to some existing element of the website by opening
