@@ -7,15 +7,11 @@ hide_table_of_contents: true
 
 # Specification
 
-The PURL (Package-URL) specification has been standardized with
-[ECMA-427 1st Edition](https://ecma-international.org/publications-and-standards/standards/ecma-427/).
-
-[ECMA-427 2nd Edition](https://ecma-tc54.github.io/ECMA-427/) has been
-approved by [Ecma TC54](https://tc54.org/) and is pending approval by the Ecma
-General Assembly in December 2026.
+The PURL (Package-URL) specification has been standardized as [ECMA-427 2nd Edition](https://ecma-tc54.github.io/ECMA-427/)
+which was approved by the Ecma General Assembly in December 2026.
 
 The [Release Notes for ECMA-427 2nd Edition](https://github.com/package-url/purl-spec/blob/main/docs/specification/ECMA-427-2nd_Edition-Release_notes.md)
-explain the major changes.
+explain the major changes from [ECMA-427 1st Edition](https://ecma-international.org/publications-and-standards/standards/ecma-427/).
 
 See also <Link to="/docs/purl/test-schema-changes">PURL test schema v0.2 changes</Link> for details about the related PURL Test Schema changes.
 
