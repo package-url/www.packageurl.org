@@ -14,6 +14,11 @@
     "source": "docs/specification/how-to-parse.md",
     "dest": "website/docs/purl/how-to-parse.md"
   },
+    {
+    "repo": "purl-spec",
+    "source": "docs/tests/test-cases.md",
+    "dest": "website/docs/purl/test-cases.md"
+  },
   {
     "repo": "purl-spec",
     "source": "docs/tests/test-overview.md",
