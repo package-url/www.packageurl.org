@@ -6,7 +6,7 @@
   },
   {
     "repo": "purl-spec",
-    "source": "docs/specification/docs/ecma-427_2nd-edition-release_notes.md",
+    "source": "docs/specification/ecma-427_2nd-edition-release_notes.md",
     "dest": "website/docs/purl/ecma-427_2nd-edition-release_notes.md"
   },
   {
