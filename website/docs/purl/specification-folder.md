@@ -31,4 +31,6 @@ not currently included in **ECMA-427**:
 
 - **How to build a PURL**: Instructions for building a PURL.
 - **How to parse a PURL**: Instructions for parsing a PURL.
+- **ECMA-427 2nd Edition Release Notes**: Explanation of the changes between
+  ECMA-427 2nd and 1st editions.
 - **Tests**: Overview and details for the PURL test suite.

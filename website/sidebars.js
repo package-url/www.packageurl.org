@@ -12,6 +12,7 @@ const sidebars = {
             collapsed: false,
             items: [
                 'purl/ecma-427_2nd-edition',
+                'purl/ecma-427_2nd-edition-release_notes',
                 'purl/how-to-build',
                 'purl/how-to-parse',
             ],
