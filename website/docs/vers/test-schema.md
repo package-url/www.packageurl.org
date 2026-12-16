@@ -7,20 +7,28 @@ hide_table_of_contents: true
 
 # VERS test schema
 
-The VERS Test Schema is a [JSON Schema](https://json-schema.org/) that
+The VERS test schema is a [JSON Schema](https://json-schema.org/) that
 provides the structure for tools to conform to the VERS specification for tool
 functions such as:
 
-- Build a VERS string from a native ecosystem data source;
-- Merge an array of VERS strings into a canonical VERS string;
-- Parse a VERS string to determine if a version is contained within a range;
-- Validate a VERS string,
+- Build a VERS string from a native ecosystem data source
+- Merge an array of VERS strings into a valid VERS string
+- Parse a VERS string to determine if a version is contained within a range
+- Validate a VERS string
 
 The structure of test cases used in VERS test files is defined in a JSON
-schema. The current VERS Test Schema is [vers-test.schema-0.2.json](https://github.com/package-url/vers-spec/blob/main/schemas/vers-test.schema-0.2.json).
-The VERS Test Schema v0.2 implements [JSON Schema version "Draft 2020-12"](https://json-schema.org/draft/2020-12).
+schema. The current VERS test schema is [vers-test.schema-0.2.json](https://github.com/package-url/vers-spec/blob/main/schemas/vers-test.schema-0.2.json).
+The VERS test schema v0.2 implements [JSON Schema version "Draft 2020-12"](https://json-schema.org/draft/2020-12).
 
-## VERS Test Schema v0.2 changes
+There is also an <a href="/interactive_schemas/vers-test.schema-0.2.html" target="_blank">Interactive HTML</a> `↗` presentation of the v0.2 VERS test
+schema
+
+The Interactive HTML display was created with [JSON Schema for Humans](https://github.com/coveooss/json-schema-for-humans). It allows you to display properties with
+expandable dynamic sections and tabbed sections for conditional subschemas.
+
+
+
+## VERS test schema v0.2 changes
 The VERS test schema was updated to version 0.2 on August 4, 2026. This update
 included an automated update to all of the VERS test suite files at:
 `vers-spec/tests/`. A summary of these changes is:
@@ -30,47 +38,44 @@ included an automated update to all of the VERS test suite files at:
 - 'base' to 'required'
 - 'advanced' to 'recommended'
 
-This change removes the ambiguity of the **test group** names from the v0.1
+This change removes the ambiguity of the `test_group` names from the v0.1
 VERS test schema by using names that map to Ecma conformance terminology.
 
 ### Test messages
-**Change**: Renamed **expected_failure_reason** to **expected_message**
+**Change**: Renamed `expected_failure_reason` to `expected_message`
 
 The terminology of the version 0.1 VERS test schema did not provide a
 way to provide a test case message for conditions other than failure. Some
 use cases are:
-- When an **input** contains an unregistered VERS **type**. It is important to
-  document that a VERS **type** is not registered because this means that the
-  VERS **type** is effectively unknown across tools and databases that
+- When an `input` contains an unregistered VERS `type`. It is important to
+  document that a VERS `type` is not registered because this means that the
+  VERS `type` is effectively unknown across tools and databases that
   implement VERS.
-- If a test case normalizes test case **input**, then a tool should report a
+- If a test case normalizes test case `input`, then a tool should report a
   message documenting the change.
 
 ### Test types
-**Change**: Renamed **test type** 'roundtrip' to 'validate'.
+**Change**: Renamed `test_type` 'roundtrip' to 'validate'.
 
 The general meaning of a "roundtrip" test was to confirm that a VERS
-tool can parse a canonical VERS into its components and then build a canonical
+tool can parse a valid VERS into its components and then build a valid
 VERS from those components. These functions are also known as deserialization
-and serialization. The former 'roundtrip' **test type** did not provide much
+and serialization. The former 'roundtrip' `test_type` did not provide much
 value because the input and output are required to be the same - a VERS tool
 can easily test this "roundtrip" behavior without a test case.
 
 There is a high degree of similarity between the 'parse' and 'validate'
-**test types** in terms of the functions a VERS tool performs. The key
-difference is that the **expected output** from a 'parse' test case is
-an object composed of decoded VERS components and the **expected output**
-from a 'validate' test case is a VERS string. The 'validate' **test type**
-does not require the input VERS string to be in canonical form.
+`test_types` in terms of the functions a VERS tool performs. The key
+difference is that the `expected_output` from a 'parse' test case is
+an object composed of decoded VERS components and the `expected_output`
+from a 'validate' test case is a VERS string. The 'validate' `test_type`
+does not require the input VERS string to be in valid form.
 
-## VERS Test Schema v0.1
+## VERS test schema v0.1
 
-The VERS Test Schema v0.1 is available at: https://packageurl.org/schemas/vers-test.schema-0.1.json.
+The VERS test schema v0.1 is available at: https://packageurl.org/schemas/vers-test.schema-0.1.json.
 
-There is also an <a href="/interactive_schemas/vers-test.schema-0.2.html" target="_blank">Interactive HTML</a> `↗` presentation of the v0.1 VERS Test
-Schema.
-
-The original VERS test suite files for the v0.1 VERS Test Schema are available
+The original VERS test suite files for the v0.1 VERS test schema are available
 under the [vers-spec v1.0.2 release](https://github.com/package-url/vers-spec/releases/tag/v1.0.2).
 
 
