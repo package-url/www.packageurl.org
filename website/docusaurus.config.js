@@ -166,16 +166,12 @@ const config = {
                                 label: 'Specification',
                             },
                             {
-                                to: '/docs/purl/tests-folder',
-                                label: 'Tests',
-                            },
-                            {
                                 to: '/docs/purl/purl-types',
                                 label: 'PURL Types',
                             },
                             {
-                                to: '/docs/purl/schemas',
-                                label: 'Schemas',
+                                to: '/docs/purl/tests-folder',
+                                label: 'Tests',
                             },
                         ],
                     },
