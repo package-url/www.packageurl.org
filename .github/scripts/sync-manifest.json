@@ -1,11 +1,6 @@
 [
   {
     "repo": "purl-spec",
-    "source": "docs/specification/common-qualifiers.md",
-    "dest": "website/docs/purl/common-qualifiers.md"
-  },
-  {
-    "repo": "purl-spec",
     "source": "docs/specification/ecma-427_2nd-edition-release_notes.md",
     "dest": "website/docs/purl/ecma-427_2nd-edition-release_notes.md"
   },
@@ -43,16 +38,6 @@
     "repo": "vers-spec",
     "source": "docs/specification/how-to-parse.md",
     "dest": "website/docs/vers/how-to-parse.md"
-  },
-  {
-    "repo": "vers-spec",
-    "source": "docs/specification/standard/Introduction.md",
-    "dest": "website/docs/vers/introduction.md"
-  },
-  {
-    "repo": "vers-spec",
-    "source": "docs/specification/standard/specification.md",
-    "dest": "website/docs/vers/specification.md"
   },
   {
     "repo": "vers-spec",
