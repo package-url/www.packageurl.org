@@ -94,12 +94,12 @@ const config = {
                             'vers/how-to-parse.md': `https://github.com/package-url/vers-spec/blob/main/docs/specification/how-to-parse.md`,
                             'vers/introduction.md': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,
                             'vers/specification-folder.md': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,
-                            'vers/use-cases.md': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,
+                            'vers/use-cases.md': `https://github.com/package-url/vers-spec/blob/main/docs/use-cases.md`,
 
                             'vers/tests-folder.md': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,
                             'vers/test-overview.md': `https://github.com/package-url/vers-spec/blob/main/docs/tests/test-overview.md`,
                             'vers/test-suite.md': `https://github.com/package-url/vers-spec/blob/main/docs/tests/test-suite.md`,
-                            'vers/test-schema.mdx': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,
+                            'vers/test-schema.md': `https://github.com/package-url/vers-spec/blob/main/docs/tests/test-schema.md`,
 
                             'vers/vers-types.md': `https://github.com/package-url/vers-spec/blob/main/docs/types/vers-types.md`,
 
@@ -190,12 +190,12 @@ const config = {
                                 label: 'Specification',
                             },
                             {
-                                to: '/docs/vers/tests-folder',
-                                label: 'Tests',
-                            },
-                            {
                                 to: '/docs/vers/vers-types',
                                 label: 'VERS types',
+                            },
+                            {
+                                to: '/docs/vers/tests-folder',
+                                label: 'Tests',
                             },
                             {
                                 to: '/docs/vers/faq',

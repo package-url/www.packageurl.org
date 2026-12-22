@@ -50,6 +50,7 @@ const sidebars = {
                 'vers/how-to-parse',
             ],
         },
+        'vers/vers-types',
         {
             type: 'category',
             label: 'Tests',
@@ -64,7 +65,6 @@ const sidebars = {
                 'vers/test-schema',
             ],
         },
-        'vers/vers-types',
         'vers/faq',
     ],
     getting_started: [
