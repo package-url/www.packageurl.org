@@ -143,7 +143,7 @@ export default function getPackages(baseUrl) {
         {
             name: "nix",
             url: `${baseUrl}docs/purl-spec/types/definitions/nix-definition`,
-            logo: "logo: `${baseUrl}img/nixpkgs.png`,
+            logo: `${baseUrl}img/nixpkgs.png`,
         },
         {
             name: "npm",
