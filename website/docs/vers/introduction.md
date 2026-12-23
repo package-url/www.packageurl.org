@@ -19,7 +19,7 @@ Version Range Specifier (VERS) introduces a standard URI-based syntax to
 define package version ranges and the semantics (algorithm or procedure) to
 interpret each version range notation. This standardization provides more
 accurate and consistent analysis of package version dependencies and the
-impact of known vulnerabilities or bugs on a package.
+impact of known vulnerabilities or bugs for a package.
 
 The VERS Standard is [ECMA-436](https://ecma-tc54.github.io/ECMA-436/). VERS
 was developed in concert with the Package-URL (PURL) specification and the
