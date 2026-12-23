@@ -141,6 +141,11 @@ export default function getPackages(baseUrl) {
             logo: `${baseUrl}img/mlflow.png`,
         },
         {
+            name: "nix",
+            url: `${baseUrl}docs/purl-spec/types/definitions/nix-definition`,
+            logo: "logo: `${baseUrl}img/nixpkgs.png`,
+        },
+        {
             name: "npm",
             url: `${baseUrl}docs/purl-spec/types/definitions/npm-definition`,
             logo: "https://avatars.githubusercontent.com/u/6078720?s=48&v=4",
