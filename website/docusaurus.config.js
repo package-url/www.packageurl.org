@@ -76,7 +76,7 @@ const config = {
                             'purl/specification-folder.md': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,       
                             'purl/ecma-427_1st-edition.md': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,
                             'purl/ecma-427_2nd-edition.md': `https://github.com/package-url/www.packageurl.org/blob/main/website/docs/${docPath}`,
-                            'purl/ECMA-427-2nd_Edition-Release_notes.md': `https://github.com/package-url/purl-spec/blob/main/docs/specification/ECMA-427-2nd_Edition-Release_notes.md`,
+                            'purl/ecma-427-2nd_edition-release_notes.md': `https://github.com/package-url/purl-spec/blob/main/docs/specification/ecma-427-2nd_edition-release_notes.md`,
                             'purl/how-to-build.md': `https://github.com/package-url/purl-spec/blob/main/docs/specification/how-to-build.md`,
                             'purl/how-to-parse.md': `https://github.com/package-url/purl-spec/blob/main/docs/specification/how-to-parse.md`,
 
